@@ -10,7 +10,7 @@ export default function GpsMap() {
 
   const mapQuery =
     viewMode === "all"
-      ? "Nagarbhavi, Vijayanagar, Rajajinagar, Malleshwaram, Bengaluru, Karnataka, India"
+      ? "Herohalli, Sunkadakatte, Kamakshipalya, Laggere, Bengaluru, Karnataka, India"
       : selectedArea.fullAddress;
 
   const mapEmbedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(

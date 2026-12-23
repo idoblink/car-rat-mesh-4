@@ -24,8 +24,8 @@ export default function Footer() {
               <Link href="/book" className="btn btn-primary">
                 Book a service →
               </Link>
-              <a href="tel:08618345804" className="btn btn-outline-light">
-                or just call — 086183 45804
+              <a href="tel:09663907556" className="btn btn-outline-light">
+                or just call — 096639 07556
               </a>
             </div>
           </Reveal>
@@ -35,9 +35,9 @@ export default function Footer() {
       <footer className="bg-charcoal border-t border-charcoal-light text-stone px-5 md:px-8 py-10">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-8">
           <div>
-            <span className="font-serif italic text-xl text-cream">Car Rat Protection Bangalore</span>
+            <span className="font-serif italic text-xl text-cream">Car Wiring Rat Protection</span>
             <p className="text-xs mt-2 text-stone leading-relaxed">
-              Door-to-door car rat meshing across West &amp; North-West Bengaluru. Open 9 AM – 9 PM, 7 days a week.
+              Door-to-door car rat meshing across West Bengaluru. Open 9 AM – 9 PM, 7 days a week.
             </p>
           </div>
 
@@ -50,27 +50,27 @@ export default function Footer() {
 
           <div className="text-sm space-y-2">
             <p className="text-[0.7rem] font-semibold uppercase tracking-wider text-amber mb-2">Contact Us</p>
-            <a href="tel:08618345804" className="flex items-center gap-2 hover:text-amber transition-colors duration-200">
-              <span>✆</span> <span className="text-cream font-medium">086183 45804</span>
+            <a href="tel:09663907556" className="flex items-center gap-2 hover:text-amber transition-colors duration-200">
+              <span>✆</span> <span className="text-cream font-medium">096639 07556</span>
             </a>
             <a
-              href="https://wa.me/918618345804"
+              href="https://wa.me/919663907556"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 hover:text-amber transition-colors duration-200"
             >
               <span>💬</span> <span>WhatsApp Chat</span>
             </a>
-            <a href="mailto:prasad22poojary@gmail.com" className="flex items-center gap-2 hover:text-amber transition-colors duration-200">
-              <span>✉</span> <span>prasad22poojary@gmail.com</span>
+            <a href="mailto:hanishpoojary1595@gmail.com" className="flex items-center gap-2 hover:text-amber transition-colors duration-200">
+              <span>✉</span> <span>hanishpoojary1595@gmail.com</span>
             </a>
             <p className="flex items-center gap-2">
-              <span>📍</span> <span>81, A Block, II Stage, Annapurneshwari Nagar, Bengaluru, Karnataka 560091</span>
+              <span>📍</span> <span>No 37, Tatvamsi Nilaya, Kempegowdanagar, Bengaluru, Karnataka 560091</span>
             </p>
           </div>
         </div>
         <div className="max-w-7xl mx-auto mt-10 pt-5 border-t border-charcoal-light text-[0.65rem] text-stone tracking-wider uppercase">
-          © {new Date().getFullYear()} Car Rat Protection Bangalore. All rights reserved.
+          © {new Date().getFullYear()} Car Wiring Rat Protection. All rights reserved.
         </div>
       </footer>
     </>

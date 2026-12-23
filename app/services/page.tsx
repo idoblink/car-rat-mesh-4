@@ -5,7 +5,7 @@ import Reveal from "../Reveal";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Car rat meshing — rust-proof SS 304 stainless steel wire mesh installation at your doorstep across West & North-West Bengaluru. Open 9 AM to 9 PM, 7 days a week.",
+    "Car rat meshing — rust-proof SS 304 stainless steel wire mesh installation at your doorstep across West Bengaluru. Open 9 AM to 9 PM, 7 days a week.",
 };
 
 export default function Services() {
@@ -55,7 +55,7 @@ export default function Services() {
                       100% mobile, done at your location.
                     </strong>{" "}
                     Our technicians arrive at your home or apartment parking from
-                    our Nagarbhavi base across West and North-West Bengaluru.
+                    our Kempegowdanagar base across West Bengaluru.
                     Park it, we handle the rest.
                   </p>
                 </div>
@@ -105,7 +105,7 @@ export default function Services() {
                       "Rust-proof SS 304 stainless steel wire mesh",
                       "Screw-free, non-invasive — preserves vehicle warranties",
                       "Open 9 AM – 9 PM, Monday to Sunday (7 days a week)",
-                      "Doorstep service across 8 areas in West & North-West Bengaluru",
+                      "Doorstep service across 8 areas in West Bengaluru",
                     ].map((item) => (
                       <li key={item} className="flex items-start gap-3 group">
                         <span className="text-amber mt-1 transition-transform duration-200 group-hover:translate-x-1">—</span>

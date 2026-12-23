@@ -21,7 +21,7 @@ export default function Nav() {
         {/* wordmark */}
         <Link href="/" className="flex items-center gap-2 group" onClick={() => setOpen(false)}>
           <span className="font-serif text-2xl italic tracking-tight text-charcoal group-hover:text-amber transition-colors duration-300">
-            Car Rat Protection Bangalore
+            Car Wiring Rat Protection
           </span>
         </Link>
 
@@ -38,8 +38,8 @@ export default function Nav() {
               {l.label}
             </Link>
           ))}
-          <a href="tel:08618345804" className="pill pill--amber text-[0.65rem]">
-            ✆ 086183 45804
+          <a href="tel:09663907556" className="pill pill--amber text-[0.65rem]">
+            ✆ 096639 07556
           </a>
         </nav>
 
@@ -87,8 +87,8 @@ export default function Nav() {
               {l.label}
             </Link>
           ))}
-          <a href="tel:08618345804" className="pill pill--amber w-fit text-[0.65rem] mt-1">
-            ✆ 086183 45804
+          <a href="tel:09663907556" className="pill pill--amber w-fit text-[0.65rem] mt-1">
+            ✆ 096639 07556
           </a>
         </div>
       </nav>

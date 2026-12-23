@@ -9,17 +9,17 @@ export default function Home() {
       {/* hero */}
       <section className="px-5 md:px-8 pt-20 pb-24 md:pt-32 md:pb-40">
         <div className="max-w-7xl mx-auto">
-          <p className="micro-label hero-enter">door-to-door service · west &amp; north-west bengaluru</p>
+          <p className="micro-label hero-enter">door-to-door service · west bengaluru</p>
           <h1 className="font-serif italic text-6xl md:text-8xl lg:text-[9rem] leading-[0.9] tracking-tight max-w-5xl mt-5 hero-enter hero-enter-delay-1">
             We come to
             <span className="text-amber"> you.</span>
           </h1>
           <p className="mt-4 md:mt-5 text-amber font-semibold text-xl md:text-2xl tracking-wide hero-enter hero-enter-delay-1">
-            📍 Serving {SERVICE_AREAS.length} Key Areas Across West &amp; North-West Bengaluru
+            📍 Serving {SERVICE_AREAS.length} Key Areas Across West Bengaluru
           </p>
           <p className="mt-5 md:mt-6 text-stone text-lg md:text-xl max-w-xl leading-relaxed font-light hero-enter hero-enter-delay-2">
-            Car Rat Protection Bangalore delivers 100% mobile, door-to-door car rat meshing
-            from our Nagarbhavi base. Open 7 days a week from 9 AM to 9 PM — rust-proof SS 304
+            Car Wiring Rat Protection delivers 100% mobile, door-to-door car rat meshing
+            from our Kempegowdanagar base. Open 7 days a week from 9 AM to 9 PM — rust-proof SS 304
             wire mesh installed right at your home or apartment parking.
           </p>
           <div className="mt-10 flex flex-wrap gap-4 items-center hero-enter hero-enter-delay-3">
@@ -41,8 +41,8 @@ export default function Home() {
           <Reveal delay={160}><span className="pill">door-to-door</span></Reveal>
           <Reveal delay={240}><span className="pill">ss 304 wire mesh</span></Reveal>
           <Reveal delay={320}>
-            <a href="tel:08618345804" className="pill pill--amber">
-              ✆ 086183 45804
+            <a href="tel:09663907556" className="pill pill--amber">
+              ✆ 096639 07556
             </a>
           </Reveal>
         </div>
@@ -73,14 +73,14 @@ export default function Home() {
                 preserving full airflow and vehicle warranties.
               </p>
               <p>
-                Car Rat Protection Bangalore delivers{" "}
+                Car Wiring Rat Protection delivers{" "}
                 <strong className="text-charcoal font-semibold">
                   100% mobile, door-to-door car rat meshing
                 </strong>{" "}
-                from our Nagarbhavi base across West and North-West Bengaluru, serving
-                Vijayanagar, Chandra Layout, Basaveshwaranagar, Rajajinagar,
-                Malleswaram, and Sadashivanagar. Open 7 days a week from 9 AM to 9 PM —
-                book reliable on-site engine protection today!
+                from our Kempegowdanagar base across West Bengaluru, serving Herohalli,
+                Laggere, Kempegowda Nagar, Sunkadakatte, Kamakshipalya, MC Layout
+                (Vijayanagar), Byadarahalli, and Vishwaneedam. Open 7 days a week from
+                9 AM to 9 PM — book reliable on-site engine protection today!
               </p>
             </div>
           </Reveal>
@@ -102,7 +102,7 @@ export default function Home() {
                   Active Service Areas
                 </h2>
                 <p className="text-stone mt-3 text-[1rem]">
-                  Covering {SERVICE_AREAS.length} primary service zones across West &amp; North-West Bengaluru with real-time GPS tracking.
+                  Covering {SERVICE_AREAS.length} primary service zones across West Bengaluru with real-time GPS tracking.
                 </p>
               </div>
               <Link href="/contact" className="btn btn-outline text-xs">

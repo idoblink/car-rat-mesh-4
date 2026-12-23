@@ -10,7 +10,7 @@ const transporter = nodemailer.createTransport({
 });
 
 // The email where the owner receives booking notifications
-const OWNER_EMAIL = process.env.OWNER_EMAIL || "prasad22poojary@gmail.com";
+const OWNER_EMAIL = process.env.OWNER_EMAIL || "hanishpoojary1595@gmail.com";
 
 export async function POST(req: NextRequest) {
   try {
@@ -42,7 +42,7 @@ export async function POST(req: NextRequest) {
           <h1 style="margin: 0; color: #f5f0e8; font-size: 22px; font-style: italic; font-family: Georgia, serif;">
             New Booking Request
           </h1>
-          <p style="margin: 6px 0 0; color: #a39e93; font-size: 13px;">Car Rat Protection Bangalore Website</p>
+          <p style="margin: 6px 0 0; color: #a39e93; font-size: 13px;">Car Wiring Rat Protection Website</p>
         </div>
         <div style="padding: 28px 32px;">
           <table style="width: 100%; border-collapse: collapse; font-size: 15px; color: #1a1a18;">
@@ -87,13 +87,13 @@ export async function POST(req: NextRequest) {
           </table>
         </div>
         <div style="background: #f0ede6; padding: 16px 32px; font-size: 12px; color: #7a7468;">
-          Submitted from the Car Rat Protection Bangalore website · ${new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })}
+          Submitted from the Car Wiring Rat Protection website · ${new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })}
         </div>
       </div>
     `;
 
     await transporter.sendMail({
-      from: `"Car Rat Protection Bangalore" <${process.env.GMAIL_USER || "prasad22poojary@gmail.com"}>`,
+      from: `"Car Wiring Rat Protection" <${process.env.GMAIL_USER || "hanishpoojary1595@gmail.com"}>`,
       to: OWNER_EMAIL,
       replyTo: email,
       subject: `New Booking: ${customerName} — ${service}`,
@@ -107,14 +107,14 @@ export async function POST(req: NextRequest) {
           <h1 style="margin: 0; color: #f5f0e8; font-size: 22px; font-style: italic; font-family: Georgia, serif;">
             Booking Confirmed
           </h1>
-          <p style="margin: 6px 0 0; color: #a39e93; font-size: 13px;">Car Rat Protection Bangalore</p>
+          <p style="margin: 6px 0 0; color: #a39e93; font-size: 13px;">Car Wiring Rat Protection</p>
         </div>
         <div style="padding: 28px 32px;">
           <p style="font-size: 16px; color: #1a1a18; line-height: 1.6; margin: 0 0 20px;">
             Hi <strong>${customerName}</strong>,
           </p>
           <p style="font-size: 15px; color: #1a1a18; line-height: 1.7; margin: 0 0 24px;">
-            Thank you for booking with Car Rat Protection Bangalore! We've received your request and here's a summary:
+            Thank you for booking with Car Wiring Rat Protection! We've received your request and here's a summary:
           </p>
 
           <div style="background: #f0ede6; border-radius: 4px; padding: 20px 24px; margin-bottom: 24px;">
@@ -147,22 +147,22 @@ export async function POST(req: NextRequest) {
 
           <p style="font-size: 15px; color: #4a4a4a; line-height: 1.7; margin: 0;">
             Need something urgent? Call us during operating hours:<br/>
-            <a href="tel:08618345804" style="color: #c8a830; font-weight: 700; font-size: 18px; text-decoration: none;">086183 45804</a>
+            <a href="tel:09663907556" style="color: #c8a830; font-weight: 700; font-size: 18px; text-decoration: none;">096639 07556</a>
             <span style="color: #7a7468; font-size: 13px;"> — open 9 AM – 9 PM, 7 days a week</span>
           </p>
         </div>
         <div style="background: #1a1a18; padding: 20px 32px; text-align: center;">
           <p style="margin: 0; color: #a39e93; font-size: 12px;">
-            Car Rat Protection Bangalore · Door-to-door service · West &amp; North-West Bengaluru
+            Car Wiring Rat Protection · Door-to-door service · West Bengaluru
           </p>
         </div>
       </div>
     `;
 
     await transporter.sendMail({
-      from: `"Car Rat Protection Bangalore" <${process.env.GMAIL_USER || "prasad22poojary@gmail.com"}>`,
+      from: `"Car Wiring Rat Protection" <${process.env.GMAIL_USER || "hanishpoojary1595@gmail.com"}>`,
       to: email,
-      subject: "Your booking is confirmed — Car Rat Protection Bangalore",
+      subject: "Your booking is confirmed — Car Wiring Rat Protection",
       html: customerHtml,
     });
 

@@ -6,7 +6,7 @@ import { BASE_LOCATION, BUSINESS_CATEGORIES, SERVICE_AREAS } from "../data/servi
 export const metadata: Metadata = {
   title: "Contact & Service Areas",
   description:
-    "Get in touch with Car Rat Protection Bangalore. Call 086183 45804 — open 9 AM to 9 PM, 7 days a week. Door-to-door car rat meshing across West and North-West Bengaluru.",
+    "Get in touch with Car Wiring Rat Protection. Call 096639 07556 — open 9 AM to 9 PM, 7 days a week. Door-to-door car rat meshing across West Bengaluru.",
 };
 
 export default function Contact() {
@@ -31,10 +31,10 @@ export default function Contact() {
                   Call us
                 </h2>
                 <a
-                  href="tel:08618345804"
+                  href="tel:09663907556"
                   className="font-serif italic text-4xl md:text-5xl text-charcoal hover:text-amber transition-colors duration-300"
                 >
-                  086183 45804
+                  096639 07556
                 </a>
                 <p className="text-stone text-[0.9rem] mt-3 font-light">
                   Tap to call. Open 9 AM to 9 PM, 7 days a week.
@@ -48,7 +48,7 @@ export default function Contact() {
                   WhatsApp
                 </h2>
                 <a
-                  href="https://wa.me/918618345804"
+                  href="https://wa.me/919663907556"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-charcoal text-lg hover:text-amber transition-colors duration-300 underline underline-offset-4 hover:no-underline"
@@ -56,7 +56,7 @@ export default function Contact() {
                   Chat on WhatsApp →
                 </a>
                 <p className="text-stone text-[0.9rem] mt-3 font-light">
-                  Message us directly on WhatsApp at 086183 45804.
+                  Message us directly on WhatsApp at 096639 07556.
                 </p>
               </div>
             </Reveal>
@@ -67,10 +67,10 @@ export default function Contact() {
                   Email
                 </h2>
                 <a
-                  href="mailto:prasad22poojary@gmail.com"
+                  href="mailto:hanishpoojary1595@gmail.com"
                   className="text-charcoal text-lg hover:text-amber transition-colors duration-300 break-all"
                 >
-                  prasad22poojary@gmail.com
+                  hanishpoojary1595@gmail.com
                 </a>
                 <p className="text-stone text-[0.9rem] mt-3 font-light">
                   For bookings, use the{" "}
@@ -111,18 +111,19 @@ export default function Contact() {
               <div className="border-t border-stone-light/40 pt-10">
                 <p className="micro-label">about us</p>
                 <p className="text-stone leading-relaxed text-[1.05rem]">
-                  Car Rat Protection Bangalore delivers 100% mobile, door-to-door
-                  car rat meshing from our Nagarbhavi base across West and
-                  North-West Bengaluru, serving Vijayanagar, Chandra Layout,
-                  Basaveshwaranagar, Rajajinagar, Malleswaram, and Sadashivanagar.
-                  Open 7 days a week from 9 AM to 9 PM, our technicians arrive at
-                  your home or apartment parking to install rust-proof SS 304
-                  stainless steel wire mesh around engine bays, wiring harnesses,
-                  AC intake vents, and bumper gaps. Rodents chewing modern wiring
-                  harnesses, brake lines, and sensors can trigger repair bills
-                  exceeding ₹80,000. Our screw-free, non-invasive installations
-                  block rats permanently while preserving full airflow and vehicle
-                  warranties. Book reliable on-site engine protection today!
+                  Car Wiring Rat Protection delivers 100% mobile, door-to-door
+                  car rat meshing from our Kempegowdanagar base across West
+                  Bengaluru, serving Herohalli, Laggere, Kempegowda Nagar,
+                  Sunkadakatte, Kamakshipalya, MC Layout (Vijayanagar),
+                  Byadarahalli, and Vishwaneedam. Open 7 days a week from 9 AM to
+                  9 PM, our technicians arrive at your home or apartment parking
+                  to install rust-proof SS 304 stainless steel wire mesh around
+                  engine bays, wiring harnesses, AC intake vents, and bumper gaps.
+                  Rodents chewing modern wiring harnesses, brake lines, and
+                  sensors can trigger repair bills exceeding ₹80,000. Our
+                  screw-free, non-invasive installations block rats permanently
+                  while preserving full airflow and vehicle warranties. Book
+                  reliable on-site engine protection today!
                 </p>
                 <div className="flex flex-wrap gap-2 mt-6">
                   {BUSINESS_CATEGORIES.map((category) => (
@@ -140,7 +141,7 @@ export default function Contact() {
                   Doorstep Service Areas ({SERVICE_AREAS.length} Active Hubs)
                 </h3>
                 <p className="text-stone text-[0.95rem] leading-relaxed mb-6 font-light">
-                  We travel to you anywhere across West &amp; North-West Bengaluru and the following designated service areas:
+                  We travel to you anywhere across West Bengaluru and the following designated service areas:
                 </p>
                 <ul className="space-y-2.5 text-[0.85rem] text-charcoal font-medium">
                   {SERVICE_AREAS.map((area) => (

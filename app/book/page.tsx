@@ -86,8 +86,8 @@ function BookingForm() {
           Thank you! Your booking request has been sent and a confirmation
           email is on its way. We&apos;ll call you shortly to confirm your
           slot. If you need anything urgent, call us directly at{" "}
-          <a href="tel:08618345804" className="text-amber font-semibold">
-            086183 45804
+          <a href="tel:09663907556" className="text-amber font-semibold">
+            096639 07556
           </a>
           .
         </p>
@@ -193,7 +193,7 @@ function BookingForm() {
             list="bengaluru-service-areas"
             value={addressValue}
             onChange={(e) => setAddressValue(e.target.value)}
-            placeholder="Full address (e.g. Nagarbhavi, Vijayanagar, Rajajinagar...)"
+            placeholder="Full address (e.g. Herohalli, Sunkadakatte, Laggere...)"
             className="form-field"
           />
           <datalist id="bengaluru-service-areas">
@@ -204,7 +204,7 @@ function BookingForm() {
             ))}
           </datalist>
           <p className="text-[0.75rem] text-stone mt-2">
-            Tip: You can select one of our designated service areas or enter your custom doorstep address in West &amp; North-West Bengaluru.
+            Tip: You can select one of our designated service areas or enter your custom doorstep address in West Bengaluru.
           </p>
         </div>
       </Reveal>
@@ -228,8 +228,8 @@ function BookingForm() {
         <div className="border border-red-300 bg-red-50 rounded-sm p-5 text-[0.9rem] text-red-800 hero-enter">
           Something went wrong — please try again. If it keeps failing, just call
           us at{" "}
-          <a href="tel:08618345804" className="font-semibold underline">
-            086183 45804
+          <a href="tel:09663907556" className="font-semibold underline">
+            096639 07556
           </a>{" "}
           and we&apos;ll book it manually.
         </div>
@@ -284,12 +284,12 @@ export default function BookPage() {
       <section className="border-t border-stone-light/40 px-5 md:px-8 py-12">
         <div className="max-w-3xl mx-auto text-center text-[0.9rem] text-stone font-light">
           Prefer to just call?{" "}
-          <a href="tel:08618345804" className="text-amber font-semibold hover:underline underline-offset-4">
-            086183 45804
+          <a href="tel:09663907556" className="text-amber font-semibold hover:underline underline-offset-4">
+            096639 07556
           </a>{" "}
           — open 9 AM – 9 PM, 7 days a week, or chat on{" "}
           <a
-            href="https://wa.me/918618345804"
+            href="https://wa.me/919663907556"
             target="_blank"
             rel="noopener noreferrer"
             className="text-amber font-semibold hover:underline underline-offset-4"
